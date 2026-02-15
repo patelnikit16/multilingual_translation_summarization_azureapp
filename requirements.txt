@@ -1,0 +1,32 @@
+streamlit
+pandas
+langdetect
+transformers
+audio-recorder-streamlit
+faster-whisper
+torch
+torchaudio
+torchvision
+pydub
+requests
+sentencepiece
+numpy
+protobuf
+scipy
+pillow
+pytz
+validators
+tqdm
+aiohttp
+
+
+
+
+# streamlit
+# torch
+# transformers
+# langdetect
+# audio_recorder_streamlit
+# faster-whisper
+# ctranslate2
+# sentencepiece
